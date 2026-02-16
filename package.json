@@ -1,0 +1,34 @@
+{
+  "name": "openai-voice-agent-hp",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build-check": "tsc --noEmit",
+    "build": "tsc -p tsconfig.json",
+    "start": "tsx server.ts",
+    "start2": "tsx server2.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.16.1",
+  "compilerOptions": {
+    "module": "ESNext"
+  },
+  "devDependencies": {
+    "@types/dotenv": "^8.2.3",
+    "@types/node": "^24.10.0",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@openai/agents": "^0.3.1",
+    "@openai/agents-extensions": "^0.3.1",
+    "dotenv": "^17.2.3",
+    "fastify": "^5.6.1",
+    "fastify-raw-body": "^5.0.0",
+    "openai": "^6.8.1",
+    "zod": "^3.25.76"
+  }
+}
